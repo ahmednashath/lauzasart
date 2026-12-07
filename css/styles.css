@@ -253,6 +253,14 @@ p {
   padding: 5rem 0;
 }
 
+.page-home .feature-collage {
+  padding-bottom: 2rem;
+}
+
+.page-home .feature-collage + .merchandise {
+  padding-top: 2rem;
+}
+
 .section-header {
   margin-bottom: 2rem;
 }
@@ -266,7 +274,7 @@ p {
 
 .featured-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1fr 1fr;
   gap: 1.6rem;
 }
 
